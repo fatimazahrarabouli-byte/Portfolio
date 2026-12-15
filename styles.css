@@ -611,8 +611,10 @@ hr {
 }
 
 .Contact .contact-detail {
-    display: inline-flex;
-    align-items: center;
+    display: inline-flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: flex-start;
     gap: 0.75rem;
     color: #e2e8f0;
     font-size: 1.17rem;
@@ -622,9 +624,17 @@ hr {
 }
 
 .Contact .contact-detail img {
+    display: block;
+    margin: 0 !important;
     width: 30px;
     height: 30px;
     flex: 0 0 auto;
+}
+
+.Contact .contact-detail span {
+    display: block;
+    margin: 0;
+    line-height: 30px;
 }
 
 .mailAndPhone{
