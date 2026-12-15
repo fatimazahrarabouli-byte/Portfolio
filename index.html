@@ -6,7 +6,7 @@
     <link rel="stylesheet" href="styles.css"/>
     <title>Fatimazahra-Rabouli</title>
 </head>
-<body class="homePage">
+<body class="homePage network-page">
   <header>
     <img src="assets/imgs/logo.png" alt="Fatimazahra logo"  class="logo"/>
     <nav class="navigation">
@@ -22,7 +22,7 @@
         </ul>
     </nav>
   </header>
-  <hr/>
+  <hr/><canvas class="site-network" aria-hidden="true"></canvas>
 <section class="hero">
   <img class="arrow" src="assets/imgs/arrows2.png" alt="arrow" />
   <div class="heroSub">
@@ -508,6 +508,7 @@
   <div class="footerContactLinks"><a href="mailto:fatimazahrarabouli@gmail.com" aria-label="Email"><img src="assets/svg/Email.svg" alt=""></a><a href="https://www.linkedin.com/in/fatima-zahra-rabouli" target="_blank" rel="noopener" aria-label="LinkedIn"><img src="assets/svg/linkedin.svg" alt=""></a><a href="https://github.com/fatimazahrarabouli-byte/" target="_blank" rel="noopener" aria-label="GitHub"><img src="assets/svg/github.svg" alt=""></a></div>
 </footer>
 
+<script src="network-background.js"></script>
 <script>
   document.getElementById('contactForm').addEventListener('submit', function (event) {
     event.preventDefault();

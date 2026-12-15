@@ -3,34 +3,166 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Industrial engineering experience at Yazaki Morocco Kénitra: KanbanProd and Kanban system digitalisation.">
   <link rel="stylesheet" href="styles.css">
   <title>Experience | Fatima Zahra Rabouli</title>
 </head>
-<body>
+<body class="experience-page">
   <header><a href="index.html"><img src="assets/imgs/logo.png" alt="Fatimazahra logo" class="logo"></a><nav class="navigation"><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About me</a></li><li><a href="resume.html">Resume</a></li><li><a href="experience.html" aria-current="page">Experience</a></li><li><a href="works.html">My works</a></li><li><a href="certificates.html">Certificates</a></li><li><a href="contact.html">Contact</a></li></ul></nav></header>
   <hr>
-  <main class="page-main"><section class="resumeSection"><div class="resumeContainer">
-    <div class="resumeHeader"><h1 class="resumeTitle">Professional Experience</h1><div class="resumeLine"></div><p class="resumeDescription">Projects and contributions in industrial engineering and digital transformation.</p></div>
-    <div class="experienceSection"><div class="experienceCard"><div class="timelineIcon"></div><div class="experienceContent">
-      <h2 class="experienceTitle">Intern - Industrial Engineering Department (PFE)</h2>
-      <div class="experienceDate">2026 · Kénitra, Morocco</div><div class="experienceCompany">Yazaki Morocco Kénitra (YMK)</div><div class="experienceRole"><strong>Project:</strong> Digitalization of the Kanban System for Ford Production Lines (Ford V710, Zone P3)</div>
-      <ul class="experienceDetails"><li><strong>Define:</strong> Mapped the manual Kanban card process and identified bottlenecks through Gemba Walks.</li><li><strong>Measure:</strong> Collected cycle time and Takt Time data across the production line.</li><li><strong>Analyze:</strong> Used Yamazumi charts and root-cause analysis to identify delays and line imbalance.</li><li><strong>Improve:</strong> Designed and developed <strong>KanbanProd</strong>, a desktop application built with JavaScript, HTML, CSS and Electron.</li><li><strong>Control:</strong> Validated the solution on the shop floor with production stakeholders.</li><li><strong>Results:</strong> Reduced cycle time from 79s to 57.5s, generating estimated annual savings of ~187,600 €.</li></ul>
-      <div class="appGallery"><h3 class="appGalleryTitle">KanbanProd — Application Screenshots</h3><div class="appGalleryGrid experienceScreens"><figure class="appGalleryItem"><button class="imageZoomTrigger" type="button" aria-label="Enlarge KanbanProd login screen"><img src="assets/imgs/kanbanprod-login.png" alt="KanbanProd login screen"></button><figcaption>Operator authentication</figcaption></figure><figure class="appGalleryItem"><button class="imageZoomTrigger" type="button" aria-label="Enlarge KanbanProd sequence preparation"><img src="assets/imgs/kanbanprod-sequence.png" alt="KanbanProd sequence preparation"></button><figcaption>Kanban sequence preparation</figcaption></figure><figure class="appGalleryItem"><button class="imageZoomTrigger" type="button" aria-label="Enlarge production tracking"><img src="assets/imgs/kanbanprod-production.png" alt="Production tracking"></button><figcaption>Live production tracking</figcaption></figure></div></div>
-    </div></div></div>
-    <div class="beforeAfter professionalComparison"><h3 class="appGalleryTitle">System Transformation</h3><div class="beforeAfterGrid"><figure class="beforeAfterItem"><img src="assets/imgs/kanban-system-before.png" alt="Manual Kanban system before digitalization"><figcaption>Organisation manuelle des cartes Kanban sur la ligne de production.</figcaption></figure><figure class="beforeAfterItem"><img src="assets/imgs/kanban-system-after.png" alt="Digital KanbanProd system after digitalization"><figcaption>Poste KanbanProd digitalisé avec suivi et impression automatisés.</figcaption></figure></div></div>
-    <div class="beforeAfter cardComparison"><h3 class="appGalleryTitle">Kanban Card — Before / After</h3><div class="beforeAfterGrid"><figure class="beforeAfterItem"><img src="assets/imgs/carte-kanban-manuelle.png" alt="Manual physical Kanban card"><figcaption>Avant — Carte Kanban physique.</figcaption></figure><figure class="beforeAfterItem"><img src="assets/imgs/kanbanprod-ticket.png" alt="Digital Kanban ticket printed by KanbanProd"><figcaption>Après — Carte digitale générée par KanbanProd.</figcaption></figure></div></div>
-    <div class="imageLightbox" aria-hidden="true" role="dialog" aria-label="Image enlarged"><button class="imageLightboxClose" type="button" aria-label="Close enlarged image">×</button><img src="" alt=""></div>
-    <a class="back-home" href="index.html">← Back to home</a>
-  </div></section></main>
+  <main class="page-main experience-main">
+    <canvas class="experience-network" aria-hidden="true"></canvas>
+    <section class="experience-hero page-container reveal" aria-labelledby="experience-title">
+      <div>
+        <h1 id="experience-title">Professional <span>experience</span></h1>
+      </div>
+      <div class="hero-kanban-board" aria-hidden="true">
+        <div class="hero-kanban-columns">
+          <div class="hero-kanban-column"><span>To do</span></div>
+          <div class="hero-kanban-column"><span>In progress</span></div>
+          <div class="hero-kanban-column"><span>Done</span></div>
+        </div>
+        <i class="hero-kanban-card hero-kanban-card-one"></i>
+        <i class="hero-kanban-card hero-kanban-card-two"></i>
+        <i class="hero-kanban-card hero-kanban-card-three"></i>
+      </div>
+    </section>
+
+    <section class="experience-timeline page-container" aria-label="Professional experience timeline">
+      <article class="experience-entry reveal">
+        <div class="experience-entry-marker" aria-hidden="true"></div>
+        <aside class="experience-scene-role experience-role-inline" aria-label="Internship details">
+          <p>2026 · Kénitra, Morocco</p>
+          <h2>Intern, Industrial Engineering Department (PFE)</h2>
+          <strong>Yazaki Morocco Kénitra (YMK)</strong>
+          <span><b>Project:</b> Digitalization of the Kanban System for Ford Production Lines (Ford V710, Zone P3)</span>
+        </aside>
+        <p class="experience-intro experience-intro-inline">During my final year internship (PFE) in the Industrial Engineering department at Yazaki Morocco Kénitra, I worked on the digitalization of the Kanban system for the Ford V710 production line (Zone P3). Following the DMAIC approach, I analyzed the existing manual process on the shop floor, then designed and developed KanbanProd, a desktop application built with JavaScript, HTML, CSS and Electron. I created the application and its Kanban system from scratch, replacing paper cards with a digital workflow for sequence preparation and live production tracking. The solution was then deployed and tested directly on the production line with the operators and production stakeholders.</p>
+        <div class="tech-stack reveal" aria-label="Technologies and methods used">
+          <span>JavaScript</span><span>HTML</span><span>CSS</span><span>Electron</span><span>Lean</span><span>Yamazumi</span><span>Takt Time</span>
+        </div>
+
+        <section class="dmaic-section reveal" aria-labelledby="dmaic-title">
+          <div class="section-heading"><p class="experience-eyebrow">Methodology</p><h3 id="dmaic-title">DMAIC approach</h3></div>
+          <div class="dmaic-stepper">
+            <article class="dmaic-card"><span class="dmaic-number">01</span><h4>Define</h4><p>Mapped the manual Kanban process and identified bottlenecks through Gemba Walks.</p></article>
+            <article class="dmaic-card"><span class="dmaic-number">02</span><h4>Measure</h4><p>Collected cycle-time and Takt Time data across the production line.</p></article>
+            <article class="dmaic-card"><span class="dmaic-number">03</span><h4>Analyze</h4><p>Used Yamazumi charts and root-cause analysis to identify delays and line imbalance.</p></article>
+            <article class="dmaic-card"><span class="dmaic-number">04</span><h4>Improve</h4><p>Designed and developed KanbanProd, a desktop application built with JavaScript, HTML, CSS and Electron.</p></article>
+            <article class="dmaic-card"><span class="dmaic-number">05</span><h4>Control</h4><p>Validated the solution on the shop floor with production stakeholders.</p></article>
+          </div>
+        </section>
+
+        <section class="comparison-section reveal" aria-labelledby="system-comparison-title">
+          <div class="section-heading"><p class="experience-eyebrow">Transformation</p><h3 id="system-comparison-title">System before and after</h3></div>
+          <div class="system-transformation">
+            <figure class="system-card system-card-before"><img src="assets/imgs/kanban-system-before.png" width="1200" height="1599" loading="lazy" alt="Manual Kanban system before digitalisation"><figcaption><strong>Before: manual organisation</strong><span>Physical Kanban cards managed on the production line.</span></figcaption></figure>
+            <div class="transformation-arrow" aria-label="Cycle time decreased by 27 percent, from 79 seconds to 57.5 seconds"><span>→</span><strong>−27% cycle time</strong><small>79 s to 57.5 s</small></div>
+            <figure class="system-card system-card-after"><img src="assets/imgs/kanban-system-after.png" width="901" height="1600" loading="lazy" alt="Digital KanbanProd system after digitalisation"><figcaption><strong>After: KanbanProd</strong><span>Digital monitoring and automated printing workflow.</span></figcaption></figure>
+          </div>
+        </section>
+
+        <section class="gallery-section reveal" aria-labelledby="gallery-title">
+          <div class="section-heading"><p class="experience-eyebrow">KanbanProd</p><h3 id="gallery-title">Application screens</h3></div>
+          <div class="kanban-carousel" aria-roledescription="carousel" aria-label="KanbanProd application screenshots">
+            <button class="carousel-control carousel-prev" type="button" aria-label="Previous screenshot">←</button>
+            <div class="carousel-track">
+              <figure class="carousel-slide is-active"><button class="gallery-trigger" type="button" data-gallery="kanbanprod" data-caption="Operator authentication"><img src="assets/imgs/kanbanprod-login.png" width="1583" height="991" loading="lazy" alt="KanbanProd operator authentication screen"></button><figcaption>Operator authentication</figcaption></figure>
+              <figure class="carousel-slide"><button class="gallery-trigger" type="button" data-gallery="kanbanprod" data-caption="Kanban sequence preparation"><img src="assets/imgs/kanbanprod-sequence.png" width="1576" height="987" loading="lazy" alt="KanbanProd sequence preparation screen"></button><figcaption>Kanban sequence preparation</figcaption></figure>
+              <figure class="carousel-slide"><button class="gallery-trigger" type="button" data-gallery="kanbanprod" data-caption="Live production tracking"><img src="assets/imgs/kanbanprod-production.png" width="1582" height="987" loading="lazy" alt="KanbanProd live production tracking screen"></button><figcaption>Live production tracking</figcaption></figure>
+            </div>
+            <button class="carousel-control carousel-next" type="button" aria-label="Next screenshot">→</button>
+          </div>
+          <div class="carousel-dots" role="tablist" aria-label="Choose a screenshot"><button type="button" class="is-active" aria-label="Show operator authentication" aria-selected="true"></button><button type="button" aria-label="Show sequence preparation" aria-selected="false"></button><button type="button" aria-label="Show live production tracking" aria-selected="false"></button></div>
+        </section>
+
+        <section class="comparison-section reveal" aria-labelledby="card-comparison-title">
+          <div class="section-heading"><p class="experience-eyebrow">Kanban card</p><h3 id="card-comparison-title">Card before and after</h3></div>
+          <button class="kanban-flip-card" type="button" aria-pressed="false" aria-label="Show the digital Kanban ticket">
+            <span class="flip-card-inner">
+              <span class="flip-card-face flip-card-front"><img src="assets/imgs/carte-kanban-manuelle.png" width="1436" height="614" loading="lazy" alt="Manual physical Kanban card"><span><strong>Before: physical Kanban card</strong><em>Click to flip</em></span></span>
+              <span class="flip-card-face flip-card-back"><img src="assets/imgs/kanbanprod-ticket.png" width="720" height="405" loading="lazy" alt="Digital Kanban ticket generated by KanbanProd"><span><strong>After: KanbanProd digital ticket</strong><em>Click to flip back</em></span></span>
+            </span>
+          </button>
+        </section>
+
+        <section class="experience-results reveal" aria-labelledby="results-title">
+          <div class="section-heading"><p class="experience-eyebrow">Project impact</p><h3 id="results-title">Results</h3></div>
+          <div class="results-band" aria-label="Key project results">
+            <article><span class="result-label">Cycle time</span><strong><span class="counter" data-value="79">79</span> s <b>→</b> <span class="counter" data-value="57.5" data-decimals="1">57.5</span> s</strong></article>
+            <article><span class="result-label">Cycle-time reduction</span><strong><span class="counter" data-value="27.2" data-decimals="1">27.2</span>%</strong><small>Computed from 79 s to 57.5 s</small></article>
+            <article><span class="result-label">Estimated annual savings</span><strong>€<span class="counter" data-value="187600">187,600</span></strong><small>Documented estimate</small></article>
+          </div>
+        </section>
+      </article>
+
+      <article class="experience-entry experience-entry-game reveal">
+        <div class="experience-entry-marker" aria-hidden="true"></div>
+        <header class="game-experience-header">
+          <p class="experience-eyebrow">FSDM Robotics Club</p>
+          <h2>“Build Your First Game” Workshop</h2>
+          <p class="game-experience-meta"><span aria-hidden="true">◈</span> Organizer: FSDM Robotics Club</p>
+          <p class="game-experience-meta"><span aria-hidden="true">⌖</span> Faculty of Sciences Dhar El Mahraz, Sidi Mohamed Ben Abdellah University, Fès, Morocco</p>
+          <p class="game-experience-meta"><span aria-hidden="true">◷</span> December 12, 2026</p>
+          <p class="game-experience-meta"><span aria-hidden="true">◉</span> Role: Co-trainer who presented the workshop and guided participants</p>
+          <p class="experience-project"><strong>Project shown:</strong> “From Code to Joy”, my first 2D game made with Godot Engine</p>
+          <div class="tech-stack game-tech-stack" aria-label="Game development skills"><span>Godot Engine</span><span>GDScript</span><span>2D Game Design</span><span>Workshop Facilitation</span><span>Public Speaking</span><span>Collision Detection</span><span>Sound Design</span></div>
+        </header>
+        <div class="workshop-zigzag">
+          <article class="workshop-row"><figure><button class="gallery-trigger" type="button" data-gallery="workshop" data-caption="Presenting the workshop"><img src="assets/imgs/workshop-presentation.png" width="800" height="1000" loading="lazy" alt="Presenting the Build Your First Game workshop at the Faculty of Sciences Dhar El Mahraz, with the game's Play Again screen on a laptop"></button><figcaption>Presenting the workshop</figcaption></figure><p>In December 2026, the FSDM Robotics Club organized the “Build Your First Game” workshop at the Faculty of Sciences Dhar El Mahraz. I co-led the session and guided participants through their first steps with the Godot Engine.</p></article>
+          <article class="workshop-row workshop-row-reverse"><figure><button class="gallery-trigger" type="button" data-gallery="workshop" data-caption="Explaining my pixel-art character"><img src="assets/imgs/workshop-character.png" width="800" height="1000" loading="lazy" alt="Explaining the creation of a custom pixel-art character during the Godot workshop"></button><figcaption>Explaining my pixel-art character</figcaption></figure><p>I presented my own 2D game, “From Code to Joy”, as a practical example: a custom pixel-art character, a world built with free online assets, coin collection with a score system, enemies and falling detection that end the game, sound effects, and a scene-based architecture with four screens.</p></article>
+          <article class="workshop-row"><figure><button class="gallery-trigger" type="button" data-gallery="workshop" data-caption="Participants building their first game"><img src="assets/imgs/workshop-participants.png" width="800" height="1000" loading="lazy" alt="Participants building their first 2D game in Godot Engine during the workshop"></button><figcaption>Participants building their first game</figcaption></figure><p>Participants then built their own games step by step in Godot while I supported them.</p></article>
+        </div>
+        <a class="experience-details-link" href="https://fatimazahrarabouli-byte.github.io/Page-Game/" target="_blank" rel="noopener">View the game project <span aria-hidden="true">↗</span></a>
+      </article>
+    </section>
+    <a class="back-home page-container" href="index.html">← Back to home</a>
+  </main>
+  <div class="experience-lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Expanded KanbanProd screenshot"><button class="lightbox-close" type="button" aria-label="Close image">×</button><button class="lightbox-arrow lightbox-previous" type="button" aria-label="Previous image">←</button><figure><img src="" alt=""><figcaption></figcaption></figure><button class="lightbox-arrow lightbox-next" type="button" aria-label="Next image">→</button></div>
   <footer><p>Built by Fatima Zahra — passion for innovation &amp; digital transformation.</p><div class="footerContactLinks"><a href="mailto:fatimazahrarabouli@gmail.com" aria-label="Email"><img src="assets/svg/Email.svg" alt=""></a><a href="https://www.linkedin.com/in/fatima-zahra-rabouli" target="_blank" rel="noopener" aria-label="LinkedIn"><img src="assets/svg/linkedin.svg" alt=""></a><a href="https://github.com/fatimazahrarabouli-byte/" target="_blank" rel="noopener" aria-label="GitHub"><img src="assets/svg/github.svg" alt=""></a></div></footer>
   <script>
-    const lightbox = document.querySelector('.imageLightbox');
-    const lightboxImage = lightbox.querySelector('img');
-    const closeLightbox = () => { lightbox.classList.remove('isOpen'); lightbox.setAttribute('aria-hidden', 'true'); };
-    document.querySelectorAll('.imageZoomTrigger img').forEach((image) => image.closest('button').addEventListener('click', () => { lightboxImage.src = image.src; lightboxImage.alt = image.alt; lightbox.classList.add('isOpen'); lightbox.setAttribute('aria-hidden', 'false'); }));
-    lightbox.querySelector('.imageLightboxClose').addEventListener('click', closeLightbox);
-    lightbox.addEventListener('click', (event) => { if (event.target === lightbox) closeLightbox(); });
-    document.addEventListener('keydown', (event) => { if (event.key === 'Escape') closeLightbox(); });
+    (() => {
+      const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const heroBoard = document.querySelector('.hero-kanban-board');
+      if (heroBoard && !reduced && innerWidth >= 1100) document.addEventListener('pointermove', event => { heroBoard.style.setProperty('--kanban-tilt-x', `${((event.clientY / innerHeight) - .5) * -4}deg`); heroBoard.style.setProperty('--kanban-tilt-y', `${((event.clientX / innerWidth) - .5) * 5}deg`); }, { passive: true });
+      const reveal = document.querySelectorAll('.experience-page .reveal');
+      if ('IntersectionObserver' in window && !reduced) { const io = new IntersectionObserver(entries => entries.forEach(entry => { if (entry.isIntersecting) { entry.target.classList.add('is-visible'); io.unobserve(entry.target); } }), { threshold: .1 }); reveal.forEach(el => io.observe(el)); } else reveal.forEach(el => el.classList.add('is-visible'));
+      const animateCounter = (counter) => { const target = Number(counter.dataset.value), decimals = Number(counter.dataset.decimals || 0), duration = 1000, start = performance.now(); const tick = now => { const value = Math.min((now - start) / duration, 1) * target; counter.textContent = value.toLocaleString('en-US', { minimumFractionDigits: decimals, maximumFractionDigits: decimals }); if (value < target) requestAnimationFrame(tick); }; requestAnimationFrame(tick); };
+      if (!reduced && 'IntersectionObserver' in window) { const resultObserver = new IntersectionObserver(entries => entries.forEach(entry => { if (entry.isIntersecting) { entry.target.querySelectorAll('.counter').forEach(animateCounter); resultObserver.unobserve(entry.target); } }), { threshold: .6 }); document.querySelectorAll('.results-band').forEach(el => resultObserver.observe(el)); }
+      document.querySelectorAll('.kanban-flip-card').forEach(card => card.addEventListener('click', () => { const flipped = card.classList.toggle('is-flipped'); card.setAttribute('aria-pressed', String(flipped)); card.setAttribute('aria-label', flipped ? 'Show the physical Kanban card' : 'Show the digital Kanban ticket'); }));
+      const slides = [...document.querySelectorAll('.carousel-slide')], dots = [...document.querySelectorAll('.carousel-dots button')]; let active = 0; const showSlide = index => { active = (index + slides.length) % slides.length; slides.forEach((slide, i) => slide.classList.toggle('is-active', i === active)); dots.forEach((dot, i) => { dot.classList.toggle('is-active', i === active); dot.setAttribute('aria-selected', i === active); }); }; document.querySelector('.carousel-prev').addEventListener('click', () => showSlide(active - 1)); document.querySelector('.carousel-next').addEventListener('click', () => showSlide(active + 1)); dots.forEach((dot, i) => dot.addEventListener('click', () => showSlide(i)));
+      const lightbox = document.querySelector('.experience-lightbox'), lightboxImage = lightbox.querySelector('img'), caption = lightbox.querySelector('figcaption'); let activeTriggers = [], selected = 0, touchStartX = 0; const showLightbox = index => { selected = (index + activeTriggers.length) % activeTriggers.length; const image = activeTriggers[selected].querySelector('img'); lightboxImage.src = image.src; lightboxImage.alt = image.alt; caption.textContent = activeTriggers[selected].dataset.caption || image.alt; lightbox.classList.add('is-open'); lightbox.setAttribute('aria-hidden', 'false'); lightbox.querySelector('.lightbox-close').focus(); }; const closeLightbox = () => { lightbox.classList.remove('is-open'); lightbox.setAttribute('aria-hidden', 'true'); activeTriggers[selected]?.focus(); }; document.querySelectorAll('.gallery-trigger').forEach(trigger => trigger.addEventListener('click', () => { activeTriggers = [...document.querySelectorAll(`.gallery-trigger[data-gallery="${trigger.dataset.gallery}"]`)]; showLightbox(activeTriggers.indexOf(trigger)); })); lightbox.querySelector('.lightbox-close').addEventListener('click', closeLightbox); lightbox.querySelector('.lightbox-previous').addEventListener('click', () => showLightbox(selected - 1)); lightbox.querySelector('.lightbox-next').addEventListener('click', () => showLightbox(selected + 1)); lightbox.addEventListener('touchstart', e => { touchStartX = e.changedTouches[0].clientX; }, { passive: true }); lightbox.addEventListener('touchend', e => { const distance = e.changedTouches[0].clientX - touchStartX; if (Math.abs(distance) > 45) showLightbox(selected + (distance < 0 ? 1 : -1)); }, { passive: true }); lightbox.addEventListener('click', e => { if (e.target === lightbox) closeLightbox(); }); document.addEventListener('keydown', e => { if (!lightbox.classList.contains('is-open')) return; if (e.key === 'Escape') closeLightbox(); if (e.key === 'ArrowLeft') showLightbox(selected - 1); if (e.key === 'ArrowRight') showLightbox(selected + 1); });
+      const canvas = document.querySelector('.experience-network');
+      if (!canvas) return;
+      const context = canvas.getContext('2d');
+      if (!context) return;
+      const hero = document.querySelector('.experience-hero');
+      const points = [];
+      let frame = 0, visible = true, width = 0, height = 0;
+      const createPoints = () => {
+        points.length = 0;
+        const count = innerWidth < 701 ? 20 : 38;
+        for (let i = 0; i < count; i++) points.push({ x: Math.random() * width, y: Math.random() * height, vx: (Math.random() - .5) * .14, vy: (Math.random() - .5) * .14 });
+      };
+      const resize = () => {
+        const ratio = Math.min(devicePixelRatio || 1, 2);
+        width = canvas.clientWidth; height = canvas.clientHeight;
+        canvas.width = Math.max(1, Math.round(width * ratio)); canvas.height = Math.max(1, Math.round(height * ratio));
+        context.setTransform(ratio, 0, 0, ratio, 0, 0); createPoints(); draw();
+      };
+      const draw = () => {
+        context.clearRect(0, 0, width, height);
+        for (let i = 0; i < points.length; i++) for (let j = i + 1; j < points.length; j++) {
+          const dx = points[i].x - points[j].x, dy = points[i].y - points[j].y, distance = Math.hypot(dx, dy);
+          if (distance < 105) { context.strokeStyle = `rgba(123, 140, 255, ${.17 * (1 - distance / 105)})`; context.lineWidth = .65; context.beginPath(); context.moveTo(points[i].x, points[i].y); context.lineTo(points[j].x, points[j].y); context.stroke(); }
+        }
+        context.fillStyle = 'rgba(123, 140, 255, .52)'; points.forEach(point => { context.beginPath(); context.arc(point.x, point.y, 1.6, 0, Math.PI * 2); context.fill(); });
+      };
+      const animate = () => { if (document.hidden || !visible) return; points.forEach(point => { point.x += point.vx; point.y += point.vy; if (point.x < 0 || point.x > width) point.vx *= -1; if (point.y < 0 || point.y > height) point.vy *= -1; }); draw(); frame = requestAnimationFrame(animate); };
+      const toggle = () => { cancelAnimationFrame(frame); if (!reduced && !document.hidden && visible) frame = requestAnimationFrame(animate); };
+      if ('IntersectionObserver' in window && hero) new IntersectionObserver(entries => { visible = entries[0].isIntersecting; toggle(); }, { threshold: .05 }).observe(hero);
+      document.addEventListener('visibilitychange', toggle); addEventListener('resize', resize, { passive: true }); resize(); if (!reduced) toggle();
+    })();
   </script>
 </body>
 </html>
