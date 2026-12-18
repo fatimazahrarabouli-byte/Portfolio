@@ -2142,4 +2142,5 @@ img {
 .kanban-project-gallery img { height: 175px; }
 .kanban-results { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); overflow: hidden; border: 1px solid rgba(123, 140, 255, .42); border-radius: 16px; background: rgba(28, 37, 78, .65); }
 .kanban-results > div { padding: 1.25rem; }.kanban-results > div + div { border-left: 1px solid rgba(123, 140, 255, .25); }.kanban-results span { display: block; color: #a7b9ff; font-size: .8rem; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; }.kanban-results strong { display: block; margin-top: .55rem; color: #f0f4ff; font-size: clamp(1.15rem, 2.4vw, 1.7rem); }
+.kanbanprod-cover { object-fit: contain; background: #eaf3ff; }
 @media (max-width: 700px) { .kanban-project-gallery, .kanban-results { grid-template-columns: 1fr; }.kanban-results > div + div { border-top: 1px solid rgba(123, 140, 255, .25); border-left: 0; }.kanban-comparison img { height: 220px; } }
