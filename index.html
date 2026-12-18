@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="styles.css"/>
+    <link rel="stylesheet" href="styles.css?v=contact-form-1"/>
     <title>Fatimazahra-Rabouli</title>
 </head>
 <body class="homePage network-page">
@@ -521,9 +521,10 @@
         <img src="assets/svg/github.svg" alt="my Github account">
       </a>
     </div>
-    <form class="contactForm" id="contactForm">
+    <form class="contactForm" id="contactForm" action="https://formsubmit.co/fatimazahrarabouli@gmail.com" method="POST">
       <h2>Send me a message</h2>
-      <p>Have a project or an idea? I would be happy to discuss it with you.</p>
+      <p>Have a project or an idea? Send me a message directly — no email app needed.</p>
+      <input class="formHoney" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
       <label for="senderName">Your name</label>
       <input id="senderName" name="name" type="text" placeholder="Your Name" required>
       <label for="senderEmail">Your email</label>
@@ -531,6 +532,8 @@
       <label for="senderMessage">Your message</label>
       <textarea id="senderMessage" name="message" rows="7" placeholder="Your Message" required></textarea>
       <button type="submit">Send Message <span aria-hidden="true">✈</span></button>
+      <p class="formNote">Delivered straight to my inbox without opening Outlook.</p>
+      <p class="formStatus" id="formStatus" role="status" aria-live="polite"></p>
     </form>
   </section>
 
@@ -542,18 +545,7 @@
 </footer>
 
 <script src="network-background.js"></script>
-<script>
-  document.getElementById('contactForm').addEventListener('submit', function (event) {
-    event.preventDefault();
-    if (!this.checkValidity()) { this.reportValidity(); return; }
-    const name = document.getElementById('senderName').value;
-    const email = document.getElementById('senderEmail').value;
-    const message = document.getElementById('senderMessage').value;
-    const subject = encodeURIComponent('Portfolio contact from ' + name);
-    const body = encodeURIComponent('Name: ' + name + '\nEmail: ' + email + '\n\nMessage:\n' + message);
-    window.location.href = 'mailto:fatimazahrarabouli@gmail.com?subject=' + subject + '&body=' + body;
-  });
-</script>
+<script src="contact-form.js"></script>
 
 </body>
 </html>

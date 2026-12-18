@@ -737,6 +737,55 @@ hr {
     box-shadow: 0 8px 16px rgba(72, 80, 170, 0.4);
 }
 
+.contactForm button:disabled {
+    opacity: 0.72;
+    cursor: wait;
+    transform: none;
+    box-shadow: none;
+}
+
+.contactForm .formNote {
+    margin: 0.15rem 0 0;
+    color: rgba(226, 232, 240, 0.62);
+    font-size: 0.8rem;
+    text-align: center;
+}
+
+.formStatus {
+    display: none;
+    margin: 0.25rem 0 0;
+    padding: 0.75rem 1rem;
+    border-radius: 8px;
+    font-size: 0.88rem;
+    font-weight: 600;
+    line-height: 1.5;
+    text-align: center;
+}
+
+.formStatus.isVisible {
+    display: block;
+}
+
+.formStatus.isSuccess {
+    color: #59d5bd;
+    border: 1px solid rgba(89, 213, 189, 0.35);
+    background: rgba(89, 213, 189, 0.1);
+}
+
+.formStatus.isError {
+    color: #ff99a8;
+    border: 1px solid rgba(255, 153, 168, 0.35);
+    background: rgba(255, 153, 168, 0.1);
+}
+
+.formHoney {
+    position: absolute;
+    left: -9999px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+}
+
 .formSuccess {
     display: none;
     margin: 0.25rem 0 0;
