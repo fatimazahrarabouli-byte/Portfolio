@@ -4,6 +4,17 @@
   if (!canvas || !context) return;
 
   const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const backToTop = document.createElement('button');
+  backToTop.className = 'back-to-top';
+  backToTop.type = 'button';
+  backToTop.setAttribute('aria-label', 'Back to top');
+  backToTop.textContent = '↑';
+  document.body.append(backToTop);
+  const updateBackToTop = () => backToTop.classList.toggle('is-visible', scrollY > 480);
+  addEventListener('scroll', updateBackToTop, { passive: true });
+  backToTop.addEventListener('click', () => scrollTo({ top: 0, behavior: reduced ? 'auto' : 'smooth' }));
+  updateBackToTop();
+
   const points = [];
   let width = 0, height = 0, frame = 0;
 
